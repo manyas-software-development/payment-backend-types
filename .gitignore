@@ -1,0 +1,34 @@
+# Hidden files
+# -----------------------------------
+._*
+*~
+.~lock.*
+.env
+
+# Temp files
+# -----------------------------------
+.DS_Store
+.DS_Store?
+.Spotlight-V100
+.Trashes
+.coverage
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+# -----------------------------------
+.buildpath
+.idea
+.project
+.settings
+.vscode
+nbproject
+.prettierrc
+
+# Vendor files
+# -----------------------------------
+node_modules
+vendor
+npm-shrinkwrap.json
+
+build
